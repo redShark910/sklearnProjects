@@ -1,0 +1,32 @@
+{
+  "name": "econibot",
+  "type": "commonjs",
+  "version": "1.0.0",
+  "description": "None Yet",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p .",
+    "start": "node dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IBXCODECAT/BATUR.ai.git"
+  },
+  "author": "IBXCODECAT",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/IBXCODECAT/BATUR.ai/issues"
+  },
+  "homepage": "https://github.com/IBXCODECAT/BATUR.ai#readme",
+  "dependencies": {
+    "discord.js": "^13.6.0",
+    "dotenv": "^16.0.0",
+    "fs": "^0.0.1-security",
+    "i": "^0.3.7",
+    "mongoose": "^6.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^17.0.24",
+    "typescript": "^4.5.5"
+  }
+}
